@@ -1,4 +1,4 @@
-<h3 align="center"><samp><a href="https://github.com/rayenmo">Hi, I'm rayenmo. GameEngineer</a></samp></h3>
+<h3 align="center"><samp><a href="https://github.com/rayenmo">Hi, I'm rayenmo. a GameEngineer</a></samp></h3>
 
 <p align="center">
   👋 Gameplay · Client Systems · Game Engines<br>
@@ -24,20 +24,21 @@
         Game Client Developer Intern<br>
         <code>2026.02 — 2026.09</code>
       </p>
-      <p>Worked on client features, NPC behavior and pathfinding, as well as performance profiling and debugging.</p>
+      <p>I worked on client features, NPC behavior, as well as performance profiling and debugging.</p>
     </td>
     <td width="50%" valign="top">
       <h3>🎮 What I Work On</h3>
       <ul>
-        <li><b>Client Systems</b> · UGUI, UI frameworks and data-driven design</li>
+        <li><b>Client Systems</b> · UGUI, game frameworks and data-driven design</li>
         <li><b>Gameplay &amp; Interaction</b> · Character controllers, state machines and NPC behavior</li>
-        <li><b>Development Tools</b> · Editor extensions and configuration workflows</li>
+        <li><b>Development Tools</b> · Editor extensions and workflows</li>
       </ul>
-      <h3>🌱 Games &amp; Exploration</h3>
+      <h3>⚙️ Games &amp; Exploration</h3>
       <ul>
         <li><b>GameJam</b> · I enjoy taking part in game jams.</li>
         <li><b>Indie Games</b> · I'm also making my own indie game.</li>
         <li><b>Computer Vision</b> · Exploring the field, starting with the fundamentals.</li>
+        <li>I really love playing ACT, JRPG and SLG.</li>
       </ul>
     </td>
   </tr>
